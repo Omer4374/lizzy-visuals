@@ -48,6 +48,7 @@ public class MixScreen extends Screen {
             "entity/equipment/humanoid/diamond.png", "entity/equipment/humanoid_leggings/diamond.png",
             "item/diamond_helmet.png", "item/diamond_chestplate.png",
             "item/diamond_leggings.png", "item/diamond_boots.png"),
+        t("Schild", 3, Items.SHIELD, "entity/shield_base.png", "entity/shield_base_nopattern.png"),
         t("Diaschwert", 1, Items.DIAMOND_SWORD, "item/diamond_sword.png"),
         t("Netheritschwert", 1, Items.NETHERITE_SWORD, "item/netherite_sword.png"),
         t("Totem", 1, Items.TOTEM_OF_UNDYING, "item/totem_of_undying.png"),

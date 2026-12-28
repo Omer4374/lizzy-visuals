@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "mixmenu",
+  "version": "0.1.0",
+  "name": "Mix Menü",
+  "environment": "client",
+  "entrypoints": { "client": ["mix.MixMod"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*" }
+}
